@@ -1,5 +1,5 @@
 <div align="center">
-
+<img src="banner.gif" alt="anis-abhi banner" width="100%" />
 # `anis-abhi`
 
 **Exploring visual ideas, quiet digital keepsakes, and small web experiments.**
